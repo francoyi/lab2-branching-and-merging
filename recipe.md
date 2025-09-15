@@ -5,7 +5,7 @@
 - 1 3/4 cups granulated sugar
 - 3/4 cup unsweetened cocoa powder
 - 1 cup chocolate chips
-- 1 tsp vanilla extract
+- 2 tsp vanilla extract
 - 1/2 tsp ground cinnamon
 - (optional) 1 tbsp instant coffee
 - (optional) a handful of chocolate chunks
